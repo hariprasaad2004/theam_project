@@ -1,0 +1,49 @@
+
+:root{
+    --bg-color: #ffffff;
+    --text-color: #222;
+    --card-color: #f4f4f4;
+    --btn-color: #4CAF50;
+}
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:var(--bg-color);
+    color:var(--text-color);
+    transition:0.3s;
+}
+
+
+.dashboard{
+    padding:30px;
+}
+
+.card{
+    background:var(--card-color);
+    padding:20px;
+    border-radius:10px;
+    width:250px;
+    margin-top:20px;
+}
+
+
+button{
+    background:var(--btn-color);
+    border:none;
+    padding:10px 16px;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+    margin-right:10px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+
+.settings{
+    margin-top:30px;
+}
